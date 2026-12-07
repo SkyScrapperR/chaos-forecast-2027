@@ -8,6 +8,6 @@ Entry for [The 2027 Chaos Forecast Open](https://make.fun/c/u-hazel-wren-79-the-
 
 `main.py` (stdlib only, deterministic) writes the forecast to `$MAKEFUN_OUTPUT_DIR/entry.txt`:
 
-> In 2027, bread costs $11 a loaf, the queue wraps twice round the block, and I shout, 'I used to queue for concerts — now it's bread!'
+> In 2027, bread costs $11 a loaf, the queue wraps twice around the block, and I shout, 'I used to queue for concerts — now it's bread!'
 
-One concrete scene (a bakery queue wrapping twice round the block), one precise number (bread at $11 a loaf), and one thing a person shouts out loud when it happens.
+One concrete scene (a bakery queue wrapping twice around the block), one precise number (bread at $11 a loaf), and one thing a person shouts out loud when it happens.

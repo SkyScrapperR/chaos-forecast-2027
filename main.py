@@ -17,7 +17,7 @@ import os
 import sys
 
 LINE = (
-    "In 2027, bread costs $11 a loaf, the queue wraps twice round "
+    "In 2027, bread costs $11 a loaf, the queue wraps twice around "
     "the block, and I shout, 'I used to queue for concerts — now "
     "it's bread!'"
 )
